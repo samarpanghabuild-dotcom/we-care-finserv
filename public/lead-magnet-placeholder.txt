@@ -1,0 +1,11 @@
+Replace this file with your real PDF lead magnet at: public/lead-magnet.pdf
+
+Suggested contents (matches the spec):
+  7 Ways to Get Faster Loan Approval & Better Insurance Coverage
+    1. Improve Your CIBIL Score
+    2. Avoid Common Loan Rejections
+    3. Documentation Checklist
+    4. Choosing the Right Insurance Cover
+    5. Claim Settlement Tips
+    6. Financial Planning Basics
+    7. Expert Recommendations
